@@ -1,5 +1,4 @@
-package NumberGuessingGame;
-import javax.swing.plaf.synth.SynthTextAreaUI;
+package numberguessinggame;
 import java.util.Scanner;
 
 public class GuessNumber {

@@ -1,4 +1,4 @@
-package Operators;
+package operators;
 
 public class Unary {
     public static void unaryOperations(){

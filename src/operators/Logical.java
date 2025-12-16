@@ -1,4 +1,4 @@
-package Operators;
+package operators;
 
 public class Logical {
     public static void logicalOperations(){

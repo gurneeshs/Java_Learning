@@ -1,4 +1,4 @@
-package Operators;
+package operators;
 
 public class Shift {
     public static void shiftOperations(){

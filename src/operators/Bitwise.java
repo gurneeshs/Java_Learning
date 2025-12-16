@@ -1,4 +1,4 @@
-package Operators;
+package operators;
 
 public class Bitwise {
     public static void bitwiseOperations(){
